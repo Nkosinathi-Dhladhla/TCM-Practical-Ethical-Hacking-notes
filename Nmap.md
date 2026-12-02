@@ -65,7 +65,7 @@
   - After the command is done, type 'search SMB'
   - This command will be used to see if there are any modules for SMB enumeration.
     - you might see something like: auxiliary/scanner/smb/psexec
-    - Auxiliary - this is an auxiliary module
+    - Auxiliary - this is an auxiliary module which is used for scanning and enumeration
     - scanner - this is the action
   - Use one of the modules by typing 'use auxiliary/scanner/smb/psexec'
   - Type info to get info on how to use the module
